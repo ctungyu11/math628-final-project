@@ -9,6 +9,12 @@ Download the following files and place them in the `data/` directory:
 - `compustat.csv`
 - `ibes.csv`
 - `crsp.csv`
-- `merged_earning_data.csv`
-- `common_tickers.txt`
-- `s_and_p500.csv`
+
+### Requirements
+To install the required packages, run:
+```bash
+pip install -r requirements.txt
+```
+
+### Running the Code
+Run the main analysis script using `pead.ipynb` jupyter notebook
